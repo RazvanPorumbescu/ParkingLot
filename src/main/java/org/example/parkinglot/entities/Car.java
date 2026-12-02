@@ -1,7 +1,7 @@
 package org.example.parkinglot.entities;
 
 import jakarta.persistence.*;
-
+import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "cars")
@@ -12,16 +12,20 @@ public class Car {
     @Column(name = "id", nullable = false)
     private Long id;
 
-    @Column(name = "LICENSEPLATE")
+    @Size(min = 3, max = 100)
+    @Column(name = "LICENSEPLATE", unique = true, nullable = false, length = 100)
     private String licensePlate;
 
-    @Column(name = "PARKINGSPOT")
+    @Size(min = 3, max = 100)
+    @Column(name = "PARKINGSPOT", unique = true, nullable = false, length = 100)
     private String parkingSpot;
-
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "owner_id", nullable = false)
     private User owner;
+
+    @OneToOne(mappedBy = "car", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private CarPhoto photo;
 
     public User getOwner() {
         return owner;
@@ -55,9 +59,6 @@ public class Car {
         this.id = id;
     }
 
-    @OneToOne(mappedBy = "car", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
-    private CarPhoto photo;
-
     public CarPhoto getPhoto() {
         return photo;
     }
@@ -65,5 +66,4 @@ public class Car {
     public void setPhoto(CarPhoto photo) {
         this.photo = photo;
     }
-
 }
