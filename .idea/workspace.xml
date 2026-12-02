@@ -4,24 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c0069de7-3b35-4c98-bc71-a4b70c87b278" name="Changes" comment="CRUD for cars">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/ejb/PasswordBean.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/entities/UserGroup.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/AddUser.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/Login.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/Logout.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/addUser.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/login.jsp" afterDir="false" />
+    <list default="true" id="c0069de7-3b35-4c98-bc71-a4b70c87b278" name="Changes" comment="Added log in and usergroups">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/common/CarPhotoDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/ejb/InvoiceBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/entities/CarPhoto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/AddCarPhoto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/CarPhotos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/addCarPhoto.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jpa.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jpa.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/ejb/CarsBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/ejb/CarsBean.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/ejb/UsersBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/ejb/UsersBean.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/AddCar.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/AddCar.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/Cars.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/Cars.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/EditCar.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/EditCar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/entities/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/entities/Car.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/Users.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/parkinglot/servlets/Users.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/cars.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/cars.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/menu.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/menu.jsp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/users.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/pages/users.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,7 +26,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="45" />
+    <option name="cachedIndexableFilesCount" value="52" />
   </component>
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
@@ -70,8 +67,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Servlet" />
-        <option value="Class" />
         <option value="Jsp File" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -103,23 +100,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000248304" />
-      <entry key="MS500" value="1.0094330093011585" />
-      <entry key="S2" value="1.6810244021366574" />
-      <entry key="S5" value="2.9099243930943985" />
-      <entry key="S10" value="3.7493784660124905" />
-      <entry key="S30" value="4.525930145434337" />
-      <entry key="S60" value="4.7549464980959755" />
-      <entry key="M2" value="4.880036680299675" />
-      <entry key="M5" value="5.254036453813975" />
-      <entry key="M10" value="6.2842639418171675" />
-      <entry key="M15" value="7.14067067082641" />
-      <entry key="M30" value="8.574105307944606" />
-      <entry key="H1" value="9.626899490145405" />
-      <entry key="H2" value="10.267702150803315" />
-      <entry key="H4" value="10.631887695568482" />
-      <entry key="D1" value="38.72522344926844" />
-      <entry key="W1" value="155.5553219941434" />
+      <entry key="MS100" value="1.0023714743835939" />
+      <entry key="MS500" value="1.3001644627597768" />
+      <entry key="S2" value="2.1641801369750273" />
+      <entry key="S5" value="4.5869327982638595" />
+      <entry key="S10" value="7.798236372949312" />
+      <entry key="S30" value="12.332285610076928" />
+      <entry key="S60" value="14.011296114722363" />
+      <entry key="M2" value="14.9675284805383" />
+      <entry key="M5" value="15.869259285843356" />
+      <entry key="M10" value="17.073888829335633" />
+      <entry key="M15" value="17.99085267360341" />
+      <entry key="M30" value="19.49126884030667" />
+      <entry key="H1" value="20.582582189248807" />
+      <entry key="H2" value="21.24466241044387" />
+      <entry key="H4" value="21.62011768706906" />
+      <entry key="D1" value="49.72009035809558" />
+      <entry key="W1" value="166.55270475596643" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -130,34 +127,34 @@
       <entry key="S30" value="0.0" />
       <entry key="S60" value="0.0" />
       <entry key="M2" value="0.0" />
-      <entry key="M5" value="3.624329648753718E-175" />
-      <entry key="M10" value="1.0419921060500976E-87" />
-      <entry key="M15" value="1.4884746826052063E-58" />
-      <entry key="M30" value="2.1922208810570013E-29" />
-      <entry key="H1" value="8.87057656128833E-15" />
-      <entry key="H2" value="1.847702435746645E-7" />
-      <entry key="H4" value="8.575150190055354E-4" />
-      <entry key="D1" value="1.095292368770017" />
-      <entry key="W1" value="4.007461441484523" />
+      <entry key="M5" value="3.508402283481173E-175" />
+      <entry key="M10" value="1.0251921579091027E-87" />
+      <entry key="M15" value="1.4724323478357642E-58" />
+      <entry key="M30" value="2.180375327268105E-29" />
+      <entry key="H1" value="8.846578244807906E-15" />
+      <entry key="H2" value="1.8452013706518867E-7" />
+      <entry key="H4" value="8.569344528105859E-4" />
+      <entry key="D1" value="1.095168742328933" />
+      <entry key="W1" value="4.007396820491598" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8950250709506635" />
-      <entry key="MS500" value="0.9873326426865684" />
-      <entry key="S2" value="1.6718064280360942" />
-      <entry key="S5" value="2.9030642549904138" />
-      <entry key="S10" value="3.744790023732042" />
-      <entry key="S30" value="4.524032854685584" />
-      <entry key="S60" value="4.753942853527114" />
-      <entry key="M2" value="4.879518723117485" />
-      <entry key="M5" value="5.253734200608329" />
-      <entry key="M10" value="6.283874138980174" />
-      <entry key="M15" value="7.1402479122642175" />
-      <entry key="M30" value="8.573740742041837" />
-      <entry key="H1" value="9.626656311873283" />
-      <entry key="H2" value="10.267561474281672" />
-      <entry key="H4" value="10.6326686499598" />
-      <entry key="D1" value="39.82030170504083" />
-      <entry key="W1" value="159.56265212537875" />
+      <entry key="MS100" value="0.004615025858187658" />
+      <entry key="MS500" value="0.5939924279054369" />
+      <entry key="S2" value="1.8134781232663932" />
+      <entry key="S5" value="4.3596615296258525" />
+      <entry key="S10" value="7.654113781531645" />
+      <entry key="S30" value="12.274238371494565" />
+      <entry key="S60" value="13.980721976762467" />
+      <entry key="M2" value="14.951824268476395" />
+      <entry key="M5" value="15.862785378675406" />
+      <entry key="M10" value="17.070399304769534" />
+      <entry key="M15" value="17.98836037243762" />
+      <entry key="M30" value="19.489867476357908" />
+      <entry key="H1" value="20.58181985442561" />
+      <entry key="H2" value="21.244261909401146" />
+      <entry key="H4" value="21.620768078313798" />
+      <entry key="D1" value="50.815023335448295" />
+      <entry key="W1" value="170.55996717164228" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -219,7 +216,7 @@
       </deployment>
       <server-settings>
         <option name="DOMAIN" value="domain1" />
-        <option name="PRESERVE" value="false" />
+        <option name="PRESERVE" value="true" />
         <option name="COMPATIBILITY" value="false" />
         <option name="VIRTUAL_SERVER" />
         <option name="USERNAME" value="admin" />
@@ -395,7 +392,8 @@
     <MESSAGE value="add car and run" />
     <MESSAGE value="created the EJB" />
     <MESSAGE value="CRUD for cars" />
-    <option name="LAST_COMMIT_MESSAGE" value="CRUD for cars" />
+    <MESSAGE value="Added log in and usergroups" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added log in and usergroups" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
